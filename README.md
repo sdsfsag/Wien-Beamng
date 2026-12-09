@@ -1,6 +1,6 @@
-# Wien BeamNG.drive – 6 Bezirke
+# Wien BeamNG.drive – 6 districs
 
-Eine Wien-Map für BeamNG.drive mit den Bezirken:
+A Vienna map for BeamNG.drive featuring the districts:
 
 - 1010 – Innere Stadt
 - 1030 – Landstraße
@@ -11,15 +11,14 @@ Eine Wien-Map für BeamNG.drive mit den Bezirken:
 
 ## Features
 
-- Straßen und Gebäudegrundrisse aus amtlichen Wiener Geodaten
-- Texturierte Gebäude mit vereinfachten Fassaden
-- Automatisch schaltende, leuchtende Ampeln
-- Bushaltestellen
-- Parks, räumliche Mauern, Zäune und Stufen
-- KI-Straßennetz und zehn Startpunkte
-- Korrektur des früheren Ladefehlers „Lade Basis“
+- Roads and building floor plans based on official Viennese geodata
+- Textured buildings with simplified facades
+- Automatically cycling, illuminated traffic lights
+- Bus stops
+- Parks, solid walls, fences, and steps
+- AI road network and ten starting points
+  
+## Sources
 
-## Quellen
-
-Datenquelle: Stadt Wien – data.wien.gv.at.
-Weitere Quellen und Lizenzangaben stehen in LICENSE.md.
+Data Source: Stadt Wien – data.wien.gv.at.
+Additional sources and licensing information can be found in LICENSE.md.
